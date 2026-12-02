@@ -6,3 +6,5 @@ ManoMouse.zip
 build/
 dist/
 *.spec
+*.bat
+*.cmd

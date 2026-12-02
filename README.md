@@ -66,7 +66,7 @@ py -3.12 -m venv venv
 venv\Scripts\pip install -r requirements.txt
 venv\Scripts\pythonw mano_mouse.py
 ```
-oppure doppio clic su `AVVIA.bat` dopo aver creato il `venv`.
+oppure doppio clic su `avvia.pyw` dopo aver creato il `venv` (niente file .bat: alcuni antivirus li bloccano).
 
 | File | Cosa contiene |
 |---|---|
@@ -74,6 +74,7 @@ oppure doppio clic su `AVVIA.bat` dopo aver creato il `venv`.
 | `effetti.py` | Effetti telecinesi (finestra trasparente sopra a tutto) e lancio delle finestre |
 | `gesti.py` | Gesti personalizzabili e finestra impostazioni |
 | `vassoio.py` | Icona vicino all'orologio e avvio con Windows |
+| `avvia.pyw` | Avvio con doppio clic (usa il Python del `venv`) |
 | `hand_landmarker.task` | Modello della mano di Google MediaPipe (Apache 2.0) |
 
 ---
