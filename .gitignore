@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+impostazioni.json
+ManoMouse.zip
+build/
+dist/
+*.spec
